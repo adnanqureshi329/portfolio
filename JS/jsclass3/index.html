@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Infinite Moving Ball</title>
+<style>
+  body{
+    text-align: center;
+    font-family: sans-serif;
+  }
+
+  #box{
+    width: 500px;
+    height: 200px;
+    border: 2px solid black;
+    margin: 20px auto;
+    position: relative;
+    
+  }
+
+  #ball{
+    width: 40px;
+    height: 40px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+    top: 80px;
+    left: 0;
+
+    /* Ye 1 line hi poora jadoo hai */
+    animation: moveBall 2s linear infinite alternate;
+  }
+
+  /* Ball kahan se kahan jayegi */
+  @keyframes moveBall{
+    from{
+      left: 0;
+    }
+    to{
+      left: 460px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<h2>Infinite Moving Ball</h2>
+
+<div id="box">
+  <div id="ball"></div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key frame</title>
+    <style>
+        .contaner {
+            justify-content: center;
+        }
+
+        .box {
+            height: 200px;
+            width: 200px;
+            background-color: red;
+            border-left: 20px solid black;
+            border-right: 15px solid red;
+            border-top: 20px dotted black;
+            border-bottom: 20px double brown;
+            border-radius: 200px;
+            margin-top: 140px;
+            animation: spining 1s linear infinite;
+            margin-left: 300px;
+        }
+
+
+
+        @keyframes spining {
+            from {  
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(720deg);
+                background-color: aqua;
+            }
+
+        }
+        
+    </style>
+</head>
+
+<body style=" background-color: bisque;">
+    <div class="contaner">
+        <div class="box"></div>
+    </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design</title>
+    <style>
+        body {
+            margin: 0px;
+            display: flex;
+            background-color: rgb(208, 215, 221);
+            font-family: sans-serif;
+        }
+
+        @media screen and (min-width: 1000px) {
+            .left-sidebar {
+                width: 20%;
+                height: 100vh;
+                margin: 0px;
+                background-color: rgb(7, 7, 75);
+                color: white;
+                border: 2px solid black;
+                padding: 20px;
+            }
+
+            .right-sidebar {
+                margin-left: 20px;
+                background-color: rgb(208, 215, 221);
+                width: 80%;
+            }
+
+            .right-sidebar h2 {
+                margin-bottom: 0px;
+                color: rgb(3, 3, 68);
+
+            }
+
+            .right-sidebar p {
+                margin-top: 5px;
+                color: rgb(3, 3, 68);
+            }
+
+            .counting {
+                display: flex;
+                justify-content: space-around;
+                margin-top: 100px;
+
+            }
+
+            .box {
+                width: 150px;
+                padding: 20px;
+                background-color: white;
+                border-radius: 20px;
+
+            }
+
+            .numbers {
+                font-size: 40px;
+                color: rgb(114, 114, 241);
+                font-weight: 400;
+                rgb(72, 119, 160)
+            }
+
+            .task {
+                background-color: white;
+                border-radius: 15px;
+                margin-top: 20px;
+                padding: 10px;
+                color: black;
+            }
+            .task p {
+                color: gray;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="left-sidebar">
+        <h3>Student Hub</h3>
+        <p>Overview</p>
+        <p>Courses</p>
+        <p>Tasks</p>
+        <p>Profile</p>
+    </div>
+    <div class="right-sidebar">
+        <h2>Welcome Back!</h2>
+        <p>Your Learning Summery</p>
+
+        <div class="counting">
+            <div class="box box1">
+                <p>Courses</p>
+                <p class="numbers"> 04</p>
+            </div>
+            <div class="box box2">
+                <p>Tasks</p>
+                <p class="numbers">08</p>
+            </div>
+            <div class="box box3">
+                <p>Completed</p>
+                <p class="numbers">06</p>
+            </div>
+        </div>
+        <div class="task">
+            <h3>UPCOMING TASKS</h3>
+            <P>Task 1 . Due This week</P>
+            <hr>
+            <p>Task 2 . Dur this week</p>
+            <hr>
+            <p>Task 3. Dur tis week</p>
+
+        </div>
+    </div>
+</body>
+
+</html>

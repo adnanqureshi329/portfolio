@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ <style>
+   
+
+.container{
+    width: 100%;
+   
+}
+
+.header{
+    background: blue;
+    text-align: center;
+    background-image: url(../assets/img/bg-6.jpg);
+    color: red;
+   
+}
+
+.row-container{
+    display: flex;
+    gap: 10px;
+}
+
+.row-left{
+    width: 65%;
+    border: 8px solid red;
+    display: flex;
+    flex-direction: column;
+}
+
+.row-1, .row-2{
+    display: flex;
+}
+
+.item{
+    width: 50%;
+    height: 180px;
+    border: 1px solid black;
+    background: white;
+}
+
+.row-right{
+    width: 35%;
+    background-image: url(../assets/img/bg-1.jpg);
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding-top: 100px;
+    font-size: 20px;
+}
+.item1{background-image: url(../assets/img/bd-2.jpg);
+background-size: cover;}
+.item2{background-image: url(../assets/img/bg-5.jpg);
+background-size: cover;}
+.item3{background-image: url(../assets/img/bg-3.jpg);
+background-size: cover;}
+.item4{background-image: url(../assets/img/bg-4.jpeg);
+background-size: cover;}
+ </style>
+</head>
+<body>
+    <div class="contaner">
+        <div class="header center"> 
+            <h2 style="padding: 60px;">My Header</h2>
+
+        </div>
+        <div class="row-container">
+            <div class="row-left">
+                <div class="row-1">
+                    <div class="item item1 " ></div>
+                    <div class="item item2"></div>
+                </div>
+                <div class="row-2">
+                    <div class="item item3"></div>
+                    <div class="item item4"></div>
+                </div>
+            </div>
+            <div class="row-right"></div>
+        </div>
+    </div>
+
+</body>
+</html>

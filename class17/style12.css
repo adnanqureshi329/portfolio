@@ -1,0 +1,30 @@
+.contaner{ display: flex;
+    justify-content: space-between;
+
+}
+.box{
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+    text-align: center;
+    
+}
+.box1{
+    background-image: url(../assets/img/bg-1.jpg);
+    background-size:cover ;
+    
+}
+.box2{
+    background-image: url(../assets/img/bd-2.jpg);
+background-size: cover;}
+
+.box3{
+    background-image: url(../assets/img/bg-3.jpg);
+background-size: cover;}
+
+.box4{
+
+    background-image: url(../assets/img/bg-4.jpeg);
+    background-size: cover;
+   
+}
